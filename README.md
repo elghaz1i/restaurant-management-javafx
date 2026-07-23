@@ -20,6 +20,25 @@ restaurant : menus, clients, commandes, cuisine et tableau de bord.
 - JDBC
 - Eclipse
 
+## Aperçu de l'application
+
+### Tableau de bord
+
+Le tableau de bord présente les indicateurs principaux et les dernières
+commandes enregistrées.
+
+![Tableau de bord de Restaurant Manager](screenshots/dashboard.jpg)
+
+### Gestion du restaurant
+
+| Menus | Commandes |
+| --- | --- |
+| ![Gestion des menus](screenshots/menus.jpg) | ![Gestion des commandes](screenshots/commandes.jpg) |
+
+| Espace client | Espace cuisine |
+| --- | --- |
+| ![Espace client](screenshots/client.jpg) | ![Espace cuisine](screenshots/cuisine.jpg) |
+
 ## Structure du projet
 
 ```text
